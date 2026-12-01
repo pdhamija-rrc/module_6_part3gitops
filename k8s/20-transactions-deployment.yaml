@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: transactions
-          image: ghcr.io/pdhamija-rrc/module_6_part3_main-transactions:f6e0e76d03c8ecb05721194c5f5b304a8fd22798
+          image: ghcr.io/pdhamija-rrc/module_6_part3_main-transactions:11d4e15176cf97c37e02c6ec23314bf28ca93621
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
